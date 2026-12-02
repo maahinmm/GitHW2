@@ -10,14 +10,17 @@ public class BankAccount {
     }
 
     public void deposit(double amount) {
-        // TODO: add the amount to the balance
+        //add the amount to the balance
     }
 
     public boolean withdraw(double amount) {
-        if (amount > 0 && balance - amount >= 50) {
-            balance -= amount;
+        double totalWithdrawal = amount + 2;
+
+        if (amount > 0 && balance - totalWithdrawal >= 50) {
+            balance -= totalWithdrawal;
             return true;
         }
+
         return false;
     }
 
